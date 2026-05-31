@@ -1,0 +1,1 @@
+Developed full stack web applications including an Amazon inspired e commerce platform and an AI chatbot using React, Node.js, Vite, HTML, CSS, and JavaScript. Worked on both frontend and backend development, REST APIs, authentication, database integration, routing, cart systems, responsive UI design, and real time chatbot communication features.
